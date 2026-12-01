@@ -1,0 +1,12 @@
+[MESSAGES CONTROL]
+disable=missing-module-docstring,
+        missing-function-docstring,
+        missing-class-docstring,
+        invalid-name,
+        duplicate-code,
+        redefined-outer-name,
+        unspecified-encoding,
+        too-many-locals,
+        too-many-branches,
+        too-many-statements,
+        line-too-long
