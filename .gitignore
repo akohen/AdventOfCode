@@ -60,3 +60,7 @@ typings/
 .env
 *.pyc
 .vscode
+.aoc_cookie
+.envrc
+.direnv/
+.venv/
